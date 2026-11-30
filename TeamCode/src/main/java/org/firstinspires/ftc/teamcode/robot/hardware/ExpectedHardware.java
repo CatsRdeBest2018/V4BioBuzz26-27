@@ -1,6 +1,6 @@
 package org.firstinspires.ftc.teamcode.robot.hardware;
 
-import static org.firstinspires.ftc.teamcode.bioBuzz.robot.hardware.HardwareNames.*;
+import static org.firstinspires.ftc.teamcode.robot.hardware.HardwareNames.*;
 import com.qualcomm.hardware.gobilda.GoBildaPinpointDriver;
 import com.qualcomm.hardware.limelightvision.Limelight3A;
 import com.qualcomm.robotcore.hardware.AnalogInput;
